@@ -8,11 +8,32 @@
 
 ---
 
+## 🌐 Socials
+
+[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.comdanielshatzov)
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/Danielshazov)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/daniel-shatzov/)
+[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:shatzovdani@gmail.com)
+
+---
+
 ### 🧑‍💻 About Me
 
 - 🎓 Pursuing a degree in **Computer Science** at **Holon Institute of Technology**
-- 🛠️ Skilled in **Python** and **SQL**
+- 🛠️ Skilled in **React** **Python** and **SQL**
 - 🌱 Continuously learning and exploring new technologies to enhance my skill set
+
+---
+
+# 💻 Tech Stack
+
+![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat-square&logo=javascript&logoColor=%23F7DF1E)
+![Python](https://img.shields.io/badge/python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)
+![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat-square&logo=react&logoColor=%2361DAFB)
+![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=flat-square&logo=microsoft%20sql%20server&logoColor=white)
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=flat-square&logo=c&logoColor=white)
+![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat-square&logo=git&logoColor=white)
+![VSCode](https://img.shields.io/badge/-VSCode-007ACC?logo=visual-studio-code&logoColor=white&style=flat)
 
 ---
 
@@ -25,33 +46,26 @@ A web-based application that allows users to merge and analyze their Spotify pla
 **Tech:** React, JavaScript, Spotify API, HTML/CSS
 
 ---
+<div align="center">
 
-### 🛠️ Tech Stack
-
-![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white&style=flat)
-![SQL](https://img.shields.io/badge/-SQL-4479A1?logo=postgresql&logoColor=white&style=flat)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black&style=flat)
-![React](https://img.shields.io/badge/-React-61DAFB?logo=react&logoColor=white&style=flat)
-![Git](https://img.shields.io/badge/-Git-F05032?logo=git&logoColor=white&style=flat)
-![VSCode](https://img.shields.io/badge/-VSCode-007ACC?logo=visual-studio-code&logoColor=white&style=flat)
+![](https://github-readme-stats.vercel.app/api?username=Daniel23sh&theme=default&hide_border=false&include_all_commits=false&count_private=true)<br/>
+![](https://nirzak-streak-stats.vercel.app/?user=Daniel23sh&theme=default&hide_border=false)<br/>
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=Daniel23sh&theme=default&hide_border=false&include_all_commits=false&count_private=true&layout=compact)
 
 ---
 
-### 📈 GitHub Stats
+### ✍️ Random Dev Quote
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Daniel23sh&layout=compact&theme=radical" alt="Top Languages" />
-  <br><br>
-  <img src="https://github-readme-stats.vercel.app/api?username=Daniel23sh&show_icons=true&theme=radical" alt="Daniel's GitHub stats" />
-</p>
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=light)
 
 ---
 
-### 📫 How to Reach Me
-
-- LinkedIn: [linkedin.com/in/daniel-shatzov/](https://www.linkedin.com/in/daniel-shatzov/)
-- GitHub: [github.com/DanielShatzov](https://github.com/DanielShatzov)
+### 🔝 Top Contributed Repo
+![](https://github-contributor-stats.vercel.app/api?username=Daniel23sh&limit=5&theme=default&combine_all_yearly_contributions=true)
 
 ---
+[![](https://visitcount.itsvg.in/api?id=Daniel23sh&icon=0&color=0)](https://visitcount.itsvg.in)
 
 _Thanks for visiting – I'm always eager to connect, collaborate, and learn together! ✨_
+</div>
+
