@@ -108,7 +108,6 @@ A conversational application for creating Google Calendar events from Hebrew and
   <img src="https://img.shields.io/badge/Docker-172033?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
   <img src="https://img.shields.io/badge/Git-172033?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
   <img src="https://img.shields.io/badge/GitHub_Actions-172033?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
-  <img src="https://img.shields.io/badge/Linux-172033?style=for-the-badge&logo=linux&logoColor=white" alt="Linux"/>
   <img src="https://img.shields.io/badge/Playwright-172033?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright"/>
   <img src="https://img.shields.io/badge/Pytest-172033?style=for-the-badge&logo=pytest&logoColor=white" alt="Pytest"/>
 </p>
